@@ -1,0 +1,19 @@
+# Maven
+/target/
+
+# Gradle
+/build/
+
+# Logs
+*.log
+
+# STS/IntelliJ/Eclipse
+*.iml
+.idea/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
